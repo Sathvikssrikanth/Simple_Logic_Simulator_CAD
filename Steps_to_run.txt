@@ -1,0 +1,16 @@
+How to run the simulator
+-------------------------
+1. Keep these files together in one folder:
+   alu_netlist.v, netlist_parser.py, levels.py, simulator.py, main.py, input_vectors.txt
+
+2. Open input_vectors.txt and add the input combinations you want to test.
+   Each line is a binary string, one bit per input, in the order A, B, Sel.
+   Example:
+   000
+   101
+   111
+
+3. Run the simulator from the terminal:
+   python3 main.py
+
+4. Results appear on the terminal and are also saved in output.txt.
