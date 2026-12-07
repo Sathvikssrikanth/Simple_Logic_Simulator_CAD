@@ -2,8 +2,6 @@
 
 A Python-based combinational logic simulator that reads a gate-level Verilog netlist, extracts the circuit structure, levelizes the gates, and simulates the circuit in level order.
 
-**Course:** EE677 – Foundation of VLSI CAD  
-**Assignment:** Assignment 1 – Logic Simulator  
 **Language:** Python 3
 
 ---
